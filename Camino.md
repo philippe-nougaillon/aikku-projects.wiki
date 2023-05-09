@@ -1,5 +1,5 @@
 # Camino
-## Gérer, en équipe, vos petits projets
+### Gérer, en équipe, vos petits projets
 * Découpez vos projets en listes de choses à faire
 * Invitez vos contacts à participer
 * Assignez aux participants certaines choses à faire
