@@ -1,21 +1,27 @@
-# V2.8
+## V2.8
 
-## Thèmes
+### Thèmes
 
 Il est maintenant possible de changer les couleurs utilisées par l'application. Que vous soyez "thème sombre" ou aimé les styles plus colorés, à vous de décider parmi plus de 20 thèmes. A retrouver en haut à droite de la barre de navigation.
 
-## Rails 7.0.4.2
+### Rails 7.0.4.2
 
 Mises à jour de sécurité et d'amélioration des performances appliquées.
 
-# 2.7
+## 2.7
 
-## Export XLS des projets
+### Export des Projets en XLS
 
 Un export global des projets, ainsi que de toutes leurs données liées, vers une feuille de calcul Excel a été ajouté.
 
-## Weekly newsletter
+### Weekly newsletter
 
 Le récapitulatif des événements de la semaine passée a été largement amélioré.
+
+## 2.6
+
+### Export de l'Agenda au format iCal
+
+Pour synchroniser les échéances de vos projets et sous-projets avec votre Agenda Google/Outlook, etc.
 
  
