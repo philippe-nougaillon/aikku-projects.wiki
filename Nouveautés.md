@@ -24,4 +24,11 @@ Le récapitulatif des événements de la semaine passée a été largement amél
 
 Pour synchroniser les échéances de vos projets et sous-projets avec votre Agenda Google/Outlook, etc.
 
+## 2.5
+
+### MailLog (Historique des envois d'email)
+
+Chaque envoi d'email à destination de vos équipes est tracé et affiche s'il a été correctement envoyé et s'il a été ouvert par son destinataire.
+
+
  
