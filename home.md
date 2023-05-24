@@ -2,6 +2,10 @@
 
 ## V2.8
 
+### Synchronisation agenda
+
+Affiche un lien près à être copié et ajouté à votre calendrier personnel (Google Agenda, Apple Calendar, Outlook, ...) pour que vos échéances y apparaissent automatiquement.
+
 ### Thèmes
 
 Il est maintenant possible de changer les couleurs utilisées par l'application. Que vous soyez "thème sombre" ou aimé les styles plus colorés, à vous de décider parmi plus de 20 thèmes. A retrouver en haut à droite de la barre de navigation.
