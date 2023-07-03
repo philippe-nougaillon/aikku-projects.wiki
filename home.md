@@ -4,7 +4,7 @@
 
 ### Agenda
 
-Regroupement des tâches ayant le même intitulé et la même date d'échéance
+Regroupement des tâches ayant le même intitulé et la même date d'échéance.
 
 ### Rails 7.0.6
 
