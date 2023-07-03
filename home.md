@@ -1,6 +1,6 @@
 # Nouveautés Camino2
 
-## V2.8
+## v2.8
 
 ### Synchronisation agenda
 
@@ -14,7 +14,7 @@ Il est maintenant possible de changer les couleurs utilisées par l'application.
 
 Les mises à jour de sécurité et d'amélioration des performances ont été appliquées.
 
-## 2.7
+## v2.7
 
 ### Export des Projets en XLS
 
@@ -24,17 +24,14 @@ Un export global des projets, ainsi que de toutes leurs données liées, vers un
 
 Le récapitulatif des événements de la semaine passée a été largement amélioré.
 
-## 2.6
+## v2.6
 
 ### Export de l'Agenda au format iCal
 
 Pour synchroniser les échéances de vos projets et sous-projets avec votre Agenda Google/Outlook, etc.
 
-## 2.5
+## v2.5
 
 ### MailLog (Historique des envois d'email)
 
 Chaque envoi d'email à destination de vos équipes est tracé et affiche s'il a été correctement envoyé et s'il a été ouvert par son destinataire.
-
-
- 
