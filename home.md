@@ -4,15 +4,15 @@
 
 ### Synchronisation agenda
 
-Affiche un lien près à être copié et ajouté à votre calendrier personnel (Google Agenda, Apple Calendar, Outlook, ...) pour que vos échéances y apparaissent automatiquement.
+Affiche un lien iCal, prêt à être copier, pour ajouter à votre calendrier (Google Agenda, Apple Calendar, Outlook, ...) vos échéances de tâches et de projets.
 
 ### Thèmes
 
-Il est maintenant possible de changer les couleurs utilisées par l'application. Que vous soyez "thème sombre" ou aimé les styles plus colorés, à vous de décider parmi plus de 20 thèmes. A retrouver en haut à droite de la barre de navigation.
+Il est maintenant possible de changer les couleurs utilisées par l'application. Que vous soyez "thème sombre" ou que vous aimiez les styles plus colorés, c'est à vous de décider parmi plus de 20 thèmes, via le bouton 'Thème', à retrouver en haut à droite de la barre de navigation.
 
 ### Rails 7.0.4.2
 
-Mises à jour de sécurité et d'amélioration des performances appliquées.
+Les mises à jour de sécurité et d'amélioration des performances ont été appliquées.
 
 ## 2.7
 
