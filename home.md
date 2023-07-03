@@ -2,6 +2,10 @@
 
 ## v2.9
 
+### Agenda
+
+Regroupement des tâches ayant le même intitulé et la même date d'échéance
+
 ### Rails 7.0.6
 
 Mises à jour de sécurité et d'amélioration des performances.
