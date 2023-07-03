@@ -1,5 +1,11 @@
 # Mises à jour et Nouveautés Camino2
 
+## v2.9
+
+### Rails 7.0.6
+
+Mises à jour de sécurité et d'amélioration des performances.
+
 ## v2.8
 
 ### Synchronisation agenda
