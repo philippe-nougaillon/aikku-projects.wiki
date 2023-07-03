@@ -1,4 +1,4 @@
-# Nouveautés Camino2
+# Mises à jour et Nouveautés Camino2
 
 ## v2.8
 
