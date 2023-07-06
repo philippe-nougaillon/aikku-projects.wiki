@@ -14,7 +14,7 @@ Mises à jour de sécurité et d'amélioration des performances.
 
 ### Synchronisation agenda
 
-Affiche un lien iCal, prêt à être copier, pour ajouter à votre calendrier (Google Agenda, Apple Calendar, Outlook, ...) vos échéances de tâches et de projets.
+Affiche un lien iCal, prêt à être copié, pour ajouter à votre calendrier (Google Agenda, Apple Calendar, Outlook, ...) vos échéances de tâches et de projets.
 
 ### Thèmes
 
