@@ -19,6 +19,7 @@ Affiche un lien iCal, prêt à être copié, pour ajouter à votre calendrier (G
 ### Thèmes
 
 Il est maintenant possible de changer les couleurs utilisées par l'application. Que vous soyez "thème sombre" ou que vous aimiez les styles plus colorés, c'est à vous de décider parmi plus de 20 thèmes, via le bouton 'Thème', à retrouver en haut à droite de la barre de navigation.
+Si le thème ne change pas, forcez un rafraîchissement de la page (Ctrl-R ou ⌘-R).
 
 ### Rails 7.0.4.2
 
