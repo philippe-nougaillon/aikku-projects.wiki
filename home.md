@@ -1,5 +1,15 @@
 # Mises à jour et Nouveautés Camino2
 
+## v2.9.c
+
+### Mail Logs
+
+Affiche l'ensemble de emails envoyés, afin de pouvoir consulté leur statut d'envoi et s'ils ont été ouverts par le destinataire.
+
+### Rails 7.1.2
+
+Mises à jour de sécurité et d'amélioration des performances.
+
 ## v2.9
 
 ### Agenda
